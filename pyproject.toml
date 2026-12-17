@@ -1,0 +1,25 @@
+[project]
+name = "gif-squeeze"
+version = "0.1.0"
+description = "Shrink animated GIFs with gifsicle, by preset or down to a target size"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Leo Hart" }]
+keywords = ["gif", "gifsicle", "compression", "discord", "cli"]
+
+[project.urls]
+Homepage = "https://gifcompact.com/"
+
+[project.scripts]
+gif-squeeze = "gif_squeeze:main"
+
+[project.optional-dependencies]
+test = ["pytest", "Pillow"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["gif_squeeze"]
